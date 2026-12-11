@@ -12,6 +12,7 @@ Frontend developer in the making, studying at WeThinkCode_ Durban. Building thin
 - **Sibiya AI** — Group chat AI, tag @Sibiya → [sibiya-ai.vercel.app](https://sibiya-ai.vercel.app)
 - **KickOff Intelligence** — AI football predictions → [kick-off-intelligence.vercel.app](https://kick-off-intelligence.vercel.app)
 - **DevMzansi** — Free community for SA devs → [dev-mzansi.vercel.app](https://dev-mzansi.vercel.app)
+- **Myself Social** — Social platform → [myself-social.vercel.app](https://myself-social.vercel.app)
 
 ## 📬 Contact
 - WhatsApp: wa.me/qr/FZLHEACFAODGC1
